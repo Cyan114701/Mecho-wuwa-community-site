@@ -2,7 +2,8 @@ const CONFIG={INVITE_URL:'https://discord.gg/mecho-wuwacommunity',SERVER_ID:'149
 
 const I18N={
   ja:{
-    'nav.about':'ABOUT','nav.channels':'CHANNELS','nav.gallery':'GALLERY','nav.staff':'STAFF',
+    'nav.news':'NEWS','nav.about':'ABOUT','nav.channels':'CHANNELS','nav.gallery':'GALLERY','nav.staff':'STAFF',
+    'news.title':'サーバーニュース','news.desc':'サーバー内のイベントや運営からのお知らせを掲載します。','news.empty':'現在掲載中のニュースはありません。',
     'common.discordJoin':'Discordへ参加',
     'hero.lead':'鳴潮を、もっと深く。もっと自由に。<br>攻略も写真も雑談も、同じ世界で楽しむコミュニティ。',
     'hero.join':'Discordに参加する ↗','hero.view':'コミュニティを見る',
@@ -43,7 +44,8 @@ const I18N={
   },
 
   en:{
-  'nav.about':'ABOUT','nav.channels':'CHANNELS','nav.gallery':'GALLERY','nav.staff':'STAFF',
+  'nav.news':'NEWS','nav.about':'ABOUT','nav.channels':'CHANNELS','nav.gallery':'GALLERY','nav.staff':'STAFF',
+   'news.title':'Server News','news.desc':'Events, community updates, and announcements from the server.','news.empty':'There are no news posts at the moment.',
   'common.discordJoin':'Join Discord',
   'hero.lead':'Go deeper into Wuthering Waves. Play more freely.<br>A community where you can enjoy gameplay, photography, and casual conversation in one world.',
   'hero.join':'Join Discord ↗','hero.view':'Explore the Community',
